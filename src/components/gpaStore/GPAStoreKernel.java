@@ -13,8 +13,8 @@ public interface GPAStoreKernel extends Standard<GPAStore> {
        * @param x
        *              the element to be added
        * @updates this
-       * @requires x > 0
-       * @ensures |this| = |#this| + 1
+       * @requires x >= 0
+       * @ensures {@code this = #this * <x>}
        */
       void add(double x);
 
@@ -30,30 +30,15 @@ public interface GPAStoreKernel extends Standard<GPAStore> {
       double remove(double x);
 
       /**
-       * Returns the element at a given index.
+       * Returns the element at a given index. If i < 0, return the element at
+       * index |this| + i.
        *
        * @param i
        *              index
        * @return the element at index i.
-       * @requires {@code this /= <>} and 0 < i < |this|
+       * @requires {@code this /= <>} and -|this| < i < |this|
        */
       double elementAt(int i);
-
-      /**
-       * The highest gpa.
-       *
-       * @return the highest gpa in this
-       * @requires {@code this /= <>}
-       */
-      double max();
-
-      /**
-       * The lowest gpa.
-       *
-       * @return the lowest gpa in this
-       * @requires {@code this /= <>}
-       */
-      double min();
 
       /**
        * Reports the length of {@code this}.

@@ -46,8 +46,8 @@ public class GPAStore1L extends GPAStoreSecondary {
     public final void transferFrom(GPAStore source) {
         assert source != null : "Violation of: source is not null";
         assert source != this : "Violation of: source is not this";
-        assert source
-        instanceof GPAStore1L : "Violation of: source is of dynamic type GPAStore1L";
+        assert source instanceof GPAStore1L : "Violation of: "
+                + "source is of dynamic type GPAStore1L";
         GPAStore1L localSource = (GPAStore1L) source;
         this.rep = localSource.rep;
         localSource.createNewRep();
@@ -66,7 +66,7 @@ public class GPAStore1L extends GPAStoreSecondary {
 
     @Override
     public final void add(double x) {
-        assert x > 0;
+        assert (x >= 0) : "x not greater than or equal to 0";
         this.rep.add(x);
     }
 
@@ -87,35 +87,14 @@ public class GPAStore1L extends GPAStoreSecondary {
     @Override
     public final double elementAt(int i) {
         assert this.length() > 0;
-        assert (i < this.length() && 0 < i);
-
-        return this.rep.get(i);
-    }
-
-    @Override
-    public final double max() {
-        assert this.length() > 0;
-
-        double m = this.rep.get(0);
-        for (int i = 0; i < this.rep.size(); i++) {
-            if (this.rep.get(i) > m) {
-                m = this.rep.get(i);
-            }
+        assert (i < this.length() && 0 <= i);
+        double e = 0;
+        if (i < 0) {
+            e = this.rep.get(this.length() + i);
+        } else {
+            e = this.rep.get(i);
         }
-        return m;
-    }
-
-    @Override
-    public final double min() {
-        assert this.length() > 0;
-
-        double m = this.rep.get(0);
-        for (int i = 0; i < this.rep.size(); i++) {
-            if (this.rep.get(i) < m) {
-                m = this.rep.get(i);
-            }
-        }
-        return m;
+        return e;
     }
 
     @Override

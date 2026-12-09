@@ -1,7 +1,5 @@
 package components.gpaStore;
 
-import java.util.ArrayList;
-
 /**
  * {@code GPAStoreKernel} enhanced with secondary methods.
  */
@@ -27,28 +25,37 @@ public interface GPAStore extends GPAStoreKernel {
 
     /**
      * Elements in this sorted from lowest to highest.
+     *
      * @updates this
+     * @requires {@code this /= <>}
+     * @ensures {|this| = |#this|}
      */
     void sort();
 
     /**
-     * @param x
-     *            number of divisions
-     * @return an array of arrays containing elements from a corresponding
-     *         division
-     * @requires |this| != 0;
-     * @clears this
-     * @ensures ArrayList Contents = this ** x and #this = this ** x
+     * Returns the top i percent of GPAs in this.
+     *
+     * @param i
+     * @return {@code GPAStore} containing the top i percent of GPAs in this.
+     * @updates this
+     * @ensures |this| = |#this| * (1 - i * 0.01)
      */
-    ArrayList<GPAStore> split(int x);
+    GPAStore topPercent(int i);
 
     /**
-     * @param a
-     *            ArrayList of GPAStore
-     * @replaces this
-     * @requires |a| > 0
-     * @ensures |a| = |#a| and this = elements of a[0..n]
+     * The highest gpa.
+     *
+     * @return the highest gpa in this
+     * @requires {@code this /= <>}
      */
-    void assemble(ArrayList<GPAStore> a);
+    double max();
+
+    /**
+     * The lowest gpa.
+     *
+     * @return the lowest gpa in this
+     * @requires {@code this /= <>}
+     */
+    double min();
 
 }
