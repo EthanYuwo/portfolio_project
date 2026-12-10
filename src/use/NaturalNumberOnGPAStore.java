@@ -25,7 +25,7 @@ import components.naturalnumber.NaturalNumberSecondary;
 public class NaturalNumberOnGPAStore extends NaturalNumberSecondary {
 
     /*
-     * Private members --------------------------------------------------------
+     * Private members.
      */
 
     /**
@@ -81,7 +81,7 @@ public class NaturalNumberOnGPAStore extends NaturalNumberSecondary {
     }
 
     /*
-     * Constructors -----------------------------------------------------------
+     * Constructors.
      */
 
     /**
@@ -134,7 +134,7 @@ public class NaturalNumberOnGPAStore extends NaturalNumberSecondary {
     }
 
     /*
-     * Standard methods -------------------------------------------------------
+     * Standard methods.
      */
 
     @Override
@@ -168,7 +168,7 @@ public class NaturalNumberOnGPAStore extends NaturalNumberSecondary {
     }
 
     /*
-     * Kernel methods ---------------------------------------------------------
+     * Kernel methods.
      */
 
     @Override

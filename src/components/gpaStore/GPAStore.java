@@ -8,7 +8,7 @@ public interface GPAStore extends GPAStoreKernel {
     /**
      * The average gpa.
      *
-     * @return the highest gpa
+     * @return the average gpa
      * @requires {@code this /= <>}
      * @ensures |this| = |#this|
      */
@@ -17,7 +17,7 @@ public interface GPAStore extends GPAStoreKernel {
     /**
      * The gpa that shows up at the middle.
      *
-     * @return the highest gpa
+     * @return the median gpa
      * @requires {@code this /= <>}
      * @ensures |this| = |#this|
      */

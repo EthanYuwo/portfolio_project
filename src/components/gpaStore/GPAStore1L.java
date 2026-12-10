@@ -17,7 +17,7 @@ public class GPAStore1L extends GPAStoreSecondary {
     private ArrayList<Double> rep;
 
     /**
-     * Creator of initial representation.
+     * Creator of the initial representation.
      */
     private void createNewRep() {
         this.rep = new ArrayList<Double>();

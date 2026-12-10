@@ -161,7 +161,7 @@ public class GPAStoreSecondaryTest {
     }
 
     /**
-     * hashCode Test, where elements in {@code refG} are differently ordered.
+     * hashCode Test, where elements in {@code refG} are ordered differently.
      */
     @Test
     public void hashCodeTestDifferentOrder() {

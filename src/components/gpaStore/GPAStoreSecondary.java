@@ -7,7 +7,7 @@ package components.gpaStore;
 public abstract class GPAStoreSecondary implements GPAStore {
 
     /**
-     * Used when converting an int to a percent.
+     * Used for converting an int to a percent.
      */
     private final double percent = 0.01;
 

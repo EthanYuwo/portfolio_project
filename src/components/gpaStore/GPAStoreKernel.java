@@ -19,7 +19,8 @@ public interface GPAStoreKernel extends Standard<GPAStore> {
       void add(double x);
 
       /**
-       * Removes an element from {@code this}.
+       * Removes an element from {@code this}. Returns -1 if the element is not
+       * in {@code this}.
        *
        * @param x
        *              the element to be removed
