@@ -83,41 +83,81 @@ public class GpaStore1Ltest {
     }
 
     /**
-     * Test remove, with unique elements inside {@code this}.
+     * Test removeFirst, with unique elements inside {@code this}.
      */
     @Test
-    public void removeTest() {
+    public void removeFirstTest() {
         GPAStore testG = this.createFromArgs("3.4", "2.9", "1.2", "4.0");
         GPAStore refG = this.createFromArgs("2.9", "1.2", "4.0");
         final double x = 3.4;
-        double y = testG.remove(x);
+        double y = testG.removeFirst(x);
         assertEquals(refG, testG);
         assertEquals(x, y, 0);
     }
 
     /**
-     * Test remove, with non-unique elements inside {@code this}.
+     * Test removeFirst, with non-unique elements inside {@code this}.
      */
     @Test
-    public void removeTestDuplicateElements() {
+    public void removeFirstTestDuplicateElements() {
         GPAStore testG = this.createFromArgs("3.4", "2.9", "1.2", "4.0", "2.9");
         GPAStore refG = this.createFromArgs("3.4", "1.2", "4.0", "2.9");
 
         final double x = 2.9;
-        double y = testG.remove(x);
+        double y = testG.removeFirst(x);
         assertEquals(refG, testG);
         assertEquals(x, y, 0);
     }
 
     /**
-     * Test removing x, where x is not in {@code this}.
+     * Test removeFirst x, where x is not in {@code this}.
      */
     @Test
-    public void removeTestElementNotInThis() {
+    public void removeFirstTestElementNotInThis() {
         GPAStore testG = this.createFromArgs("3.4", "1.2", "4.0", "2.9");
         GPAStore refG = this.createFromArgs("3.4", "1.2", "4.0", "2.9");
 
-        double y = testG.remove(0);
+        double y = testG.removeFirst(0);
+        assertEquals(refG, testG);
+        assertEquals(-1, y, 0);
+    }
+
+    /**
+     * Test removeLast, with unique elements inside {@code this}.
+     */
+    @Test
+    public void removeLastTest() {
+        GPAStore testG = this.createFromArgs("3.4", "2.9", "1.2", "4.0");
+        GPAStore refG = this.createFromArgs("2.9", "1.2", "4.0");
+        final double x = 3.4;
+        double y = testG.removeLast(x);
+        assertEquals(refG, testG);
+        assertEquals(x, y, 0);
+    }
+
+    /**
+     * Test removeFirst, with non-unique elements inside {@code this}.
+     */
+    @Test
+    public void removeLastTestDuplicateElements() {
+        GPAStore testG = this.createFromArgs("3.4", "2.9", "1.2", "4.0", "2.9");
+        GPAStore refG = this.createFromArgs("3.4", "2.9", "1.2", "4.0");
+
+        final double x = 2.9;
+        double y = testG.removeLast(x);
+        assertEquals(refG, testG);
+        assertEquals(x, y, 0);
+    }
+
+    /**
+     * Test removeFirst x, where x is not in {@code this}.
+     */
+    @Test
+    public void removeLastTestElementNotInThis() {
+        GPAStore testG = this.createFromArgs("3.4", "1.2", "4.0", "2.9");
+        GPAStore refG = this.createFromArgs("3.4", "1.2", "4.0", "2.9");
+
+        double y = testG.removeFirst(0);
         assertEquals(refG, testG);
         assertEquals(-1, y, 0);
     }
