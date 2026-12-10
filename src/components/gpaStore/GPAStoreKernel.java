@@ -3,12 +3,12 @@ package components.gpaStore;
 import components.standard.Standard;
 
 /**
- * gpa Store Kernel.
+ * gpaStore Kernel with primary methods.
  *
  */
 public interface GPAStoreKernel extends Standard<GPAStore> {
       /**
-       * Adds an element to {@code this}.
+       * Adds an element to the end of {@code this}.
        *
        * @param x
        *              the element to be added
@@ -23,11 +23,24 @@ public interface GPAStoreKernel extends Standard<GPAStore> {
        *
        * @param x
        *              the element to be removed
-       * @return the removed element. -1 if the element is not in this.
-       * @updates this
+       * @return the removed element first in order. -1 if the element is not in
+       *         {@code this}.
+       * @updates {@code this}
        * @ensures |this| = |#this| - 1
        */
-      double remove(double x);
+      double removeFirst(double x);
+
+      /**
+       * Removes an element from {@code this}.
+       *
+       * @param x
+       *              the element to be removed
+       * @return the removed element last in order. -1 if the element is not in
+       *         {@code this}.
+       * @updates {@code this}
+       * @ensures |this| = |#this| - 1
+       */
+      double removeLast(double x);
 
       /**
        * Returns the element at a given index. If i < 0, return the element at

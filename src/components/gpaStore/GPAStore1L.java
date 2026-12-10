@@ -7,7 +7,7 @@ import java.util.ArrayList;
  * implementation of primary methods.
  *
  * @convention value of $this.rep > 0
- * @correspondence this = [value of $this.rep]
+ * @correspondence this = (value of $this.rep) and value of $this.rep : double
  *
  */
 public class GPAStore1L extends GPAStoreSecondary {
@@ -71,7 +71,7 @@ public class GPAStore1L extends GPAStoreSecondary {
     }
 
     @Override
-    public final double remove(double x) {
+    public final double removeFirst(double x) {
         assert this.length() > 0;
 
         double r = 0;
@@ -80,6 +80,20 @@ public class GPAStore1L extends GPAStoreSecondary {
             r = x;
         } else {
             r = -1;
+        }
+        return r;
+    }
+
+    @Override
+    public final double removeLast(double x) {
+        assert this.length() > 0;
+
+        double r = 0;
+        int i = this.rep.lastIndexOf(x);
+        if (i == -1) {
+            r = i;
+        } else {
+            r = this.rep.remove(i);
         }
         return r;
     }

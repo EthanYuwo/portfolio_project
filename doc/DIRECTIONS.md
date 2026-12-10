@@ -76,18 +76,18 @@ a few sentences per question would be ideal.
 > complete the portfolio project, how much better (or worse) do you think you
 > understand software development and why?
 
-<!-- TODO: discuss -->
+I believe I have a better understanding of software development because of the rigor and throughness I have to maintain to successfully complete this project. In particular, the process of brainstorming method ideas and then modifying/removing those methods based on how well they fit in the component has been the most eye opening for me regarding software development. The experience taught me of the iterative nature that goes into developing a component.
 
 > Also, did the portfolio project surface any gaps in your own knowledge of
 > software development. If so, what are those gaps and how did you address them?
 
-<!-- TODO: discuss -->
+The portfolio project revealed to me how little I actually paid attention towards how to write proper contracts. I had very little knowledge on what to include inside tags such as @correspondence and @convention. To address these gaps, I looked at other components and tried to understand what went into these tags and then replicate the style of the contract.
 
 > Finally, as a part of completing the portfolio project, to what extent has
 > your perspective of software development changed, if at all? In other words,
 > is software development something you still enjoy? If not, why not?
 
-<!-- TODO: discuss -->
+I believe I find software development more enjoyable, as improving my knowledge on the process has only helped me to gain a better appreciation of the discipline.
 
 > One of the challenges of completing the portfolio project is picking up a lot
 > of skills on your own. Some of these skills are, of course, software skills.
@@ -95,25 +95,26 @@ a few sentences per question would be ideal.
 > this process. Therefore, the first question is what skills did you pick up
 > through this process?
 
-<!-- TODO: discuss -->
+A skill I developed through this process was learning to expand my component beyond its initial scope. Another skill I developed was pacing myself through the project such that I was able to make steady progress while staying on top of school work.
 
 > The follow-up question is: could you rephrase these skills you picked up
 > as bullet points that you could put on a resume? Try it below.
 
-<!-- TODO: discuss -->
+-Brainstormed and implement ideas that expanded the scope of the project for the sake of improvement.
+-Managed a schedule that best drew out my ability to handle multiple projects at once.
 
 > Next, how has working on this project affected your career trajectory?
 > In other words, do you now hate the topic you picked? Or, are you even more
 > interested in it? Both outcomes are valuable to your personal development.
 
-<!-- TODO: discuss -->
+Regarding my career trajectory, I'm hoping to become a database engineer. My project has helped me to work with data and data structures, making more confident in the field I'm choosing.
 
 > Finally, consider the skills you've picked up and your current career
 > trajectory. What are some things you could do to continue on your
 > career trajectory? Also, who are some mentors you could contact to help
 > you stay on your path?
 
-<!-- TODO: discuss -->
+To continue my career trajectory, I could continue to create projects similar to this portfolio project, however in different languages. For example, creating a project that worked with python and the numpy extension would hepl demonstrate my skills in the field. Additionally, I'd also benefit to learn languages such as SQL or R would also help me. My dad is someone who works with data, so I can always go to him to get advice on how to stand out with my projects.
 
 ## Assignment Advice
 

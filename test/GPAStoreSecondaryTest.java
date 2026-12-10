@@ -20,7 +20,7 @@ public class GPAStoreSecondaryTest {
      *            the boolean elements to be added to {@code GPAStore}
      * @return the constructed GPAStore
      * @reuires entries in args are greater than 0.
-     * @ensures createFromArgs = [pairs in args]
+     * @ensures createFromArgs = (args)
      */
     private GPAStore createFromArgs(String... args) {
         GPAStore g = new GPAStore1L();

@@ -1,7 +1,7 @@
 package components.gpaStore;
 
 /**
- * GPA Store Secondary. IMPLEMENT EQUALS, HASHCODE, AND TOSTRING.
+ * Layered implementations of secondary methods for {@code GPAStoreKernel}.
  *
  */
 public abstract class GPAStoreSecondary implements GPAStore {
@@ -48,7 +48,7 @@ public abstract class GPAStoreSecondary implements GPAStore {
         GPAStore temp = this.newInstance();
         while (this.length() > 0) {
             double m = this.min();
-            temp.add(this.remove(m));
+            temp.add(this.removeFirst(m));
         }
         this.transferFrom(temp);
     }
@@ -58,7 +58,7 @@ public abstract class GPAStoreSecondary implements GPAStore {
         GPAStore g = this.newInstance();
         int target = (int) Math.floor(this.length() * this.percent * i);
         while (g.length() < target) {
-            g.add(this.remove(this.max()));
+            g.add(this.removeFirst(this.max()));
         }
         g.sort();
         return g;
